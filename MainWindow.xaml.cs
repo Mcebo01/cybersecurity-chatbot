@@ -112,7 +112,7 @@ namespace GUIapp
                     message += GetSentimentResponse(word) + " ";
                 }
 
-                // === KEYWORD RECOGNITION ===
+                // ==== KEYWORD RECOGNITION ====
                 var matches = reply.Where(r => r.ToLower().Contains(word)).ToList();
                 if (matches.Count > 0)
                 {
