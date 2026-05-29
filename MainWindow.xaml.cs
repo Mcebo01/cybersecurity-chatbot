@@ -106,7 +106,7 @@ namespace GUIapp
                     HandleInterestMemory(questions);
                 }
 
-                // === SENTIMENT DETECTION ===
+                // ==== SENTIMENT DETECTION ====
                 if (ContainsSentiment(word))
                 {
                     message += GetSentimentResponse(word) + " ";
