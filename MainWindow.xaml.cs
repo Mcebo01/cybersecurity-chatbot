@@ -34,7 +34,7 @@ namespace GUIapp
             // Initialize responses
             new respond(reply, ignore);
 
-            // Voice greeting
+            // Voice greeting (Added voice greeting functionality)
             voice_greeting greet = new voice_greeting();
             greet.greet();
 
@@ -122,7 +122,7 @@ namespace GUIapp
                 }
             }
 
-            // === CONVERSATION FLOW (Follow-ups) ===
+            // ==== CONVERSATION FLOW (Follow-ups) ====
             if (!found && !string.IsNullOrEmpty(currentTopic))
             {
                 if (questions.Contains("another") || questions.Contains("more") ||
