@@ -155,7 +155,7 @@ namespace GUIapp
             }
         }
 
-        // ===================== MEMORY & RECALL =====================
+        // ==================== MEMORY & RECALL ====================
         private void HandleInterestMemory(string input)
         {
             string lower = input.ToLower();
